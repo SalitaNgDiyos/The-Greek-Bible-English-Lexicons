@@ -3,7 +3,7 @@
 A Greek dictionary module for [theWord](https://www.theword.net/), keyed to Strong's numbers.
 
 - **Module id:** jb51 · **Title:** Greek Bible Lexicon - Various Authors · **Abbreviation:** GBL-EPV
-- **Numbers:** G1-G15737 (G1-G5624 standard Strong's; G5625-G13149 canonical Septuagint words and names; G13150-G15737 deuterocanonical words and names across Apostoliki Diakonia/Orthodox, Brenton, Rahlfs, and Swete)
+- **Numbers:** G1-G15741 (G1-G5624 standard Strong's; G5625-G13149 canonical Septuagint words and names; G13150-G15737 deuterocanonical words and names across Apostoliki Diakonia/Orthodox, Brenton, Rahlfs, and Swete; G15738-G15741 four Septuagint words that had been filed under the numbers of other words)
 - **Content:** Thayer definitions, Liddell-Scott-Jones (LSJ) definitions, Brown-Driver-Briggs and contextual entries for proper names, NT counts (Textus Receptus, Byzantine, SBLGNT), and LXX verse lists (Rahlfs, Swete, Brenton, plus Deuterocanon)
 - **Companion modules:** LXX Brenton+, SweteLXX+, LXX Rahlfs+ (see the LXX-Strong-and-RMA-Codes repository)
 
@@ -11,7 +11,14 @@ A Greek dictionary module for [theWord](https://www.theword.net/), keyed to Stro
 
 `GBL-EPV_<date>.dct.zip` contains the `.dct.twm` file. Unzip it and put it in your theWord `Modules` folder. The newest dated file is the current one.
 
-## Latest update (2026-11-21)
+## Latest update (2026-12-02)
+
+- New entries G15738 γέρας, G15739 ἠχώ, G15740 σωρός and G15741 ἐκπολεμέω, for words that had been tagged with the numbers of γῆρας, ἔχω, σορός and πολεμέω
+- G7652 corrected to ἐρεθισμός; G2865 κομίζω given its own headword and LSJ entry
+- Headwords of G1472, G1853, G5909 and G12331 corrected; verse lists of the affected entries updated
+- The LXX modules (LXX-Strongs-and-RMA-Codes) and the deuterocanon USFM files (OT-Deuterocanon-Apocrypha) were retagged to match
+
+## Earlier update (2026-11-21)
 
 - Removed leftover `(TWOT)` reference in `G5687`
 - Cleaned raw Gill footnote markers (`\{k\}`, `\{y\}`, `\k\`, `\y\`) across entries
