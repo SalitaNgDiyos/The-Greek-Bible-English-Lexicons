@@ -1,0 +1,25 @@
+﻿Number,Headword,Change,Details
+G15738,γέρας,new entry,"Definition, LSJ entry and occurrences; was filed under another number"
+G15739,ἠχώ,new entry,"Definition, LSJ entry and occurrences; was filed under another number"
+G15740,σωρός,new entry,"Definition, LSJ entry and occurrences; was filed under another number"
+G15741,ἐκπολεμέω,new entry,"Definition, LSJ entry and occurrences; was filed under another number"
+G7652,ἐρεθισμός,headword corrected,was ἐρέθισμα; its only verse (Deut 28:22) reads ἐρεθισμῷ; LSJ entry replaced; Deut 31:27 and Sir 31:29 moved here from G6011
+G2865,κομίζω,moved to its own headword,was filed under κολυμβάω with κολυμβάω’s LSJ entry; now under κομίζω with the LSJ entry for κομίζω
+G5909,ἐπιτρέχω,headword corrected,was Ἐπέδραμε
+G1853,ἔξυπνος,headword corrected,was ἔζυπνος
+G1472,ἐγχρίω,headword corrected,was ἐγκρίω
+G12331,κἀκεῖνος,headword corrected,was the fused form καΐἐκεῖνος; now listed under κἀκεῖνος with G2548
+G1094,γῆρας,verse list updated,"Br -2, R -2, S -2; 23 verses listed"
+G11315,διευλαβέομαι,verse list updated,"Br +1, R +1, S +1; 2 verses listed"
+G2036,λέγω,verse list updated,"Br -1, R -1, S -1; 3152 verses listed"
+G2125,εὐλαβέομαι,verse list updated,"Br -1, R -1, S -1; 21 verses listed"
+G2192,ἔχω,verse list updated,"Br -2, R -2, S -2; 267 verses listed"
+G2278,ἠχέω,verse list updated,"Br +1, R +1, S +1; 18 verses listed"
+G4170,πολεμέω,verse list updated,"Br -8, R -10, S -8; 173 verses listed"
+G4673,σορός,verse list updated,"Br -9, R -8, S -8; 3 verses listed"
+G6011,ἐθισμός,verse list updated,"Br -1, R -1, S -1; 2 verses listed"
+G7652,ἐρεθισμός,verse list updated,"Br +1, R +1, S +1; 2 verses listed"
+G8416,προσεῖπον,verse list updated,"Br +1, R +1, S +1; 2 verses listed"
+G7652,ἐρεθισμός,deuterocanon verses added,"Sir 31:29 O·R, 34:29 S·Br; O = Orthodox text · R = Rahlfs · S = Swete · Br = Brenton (marks show which editions have the word where they differ)"
+G11315,διευλαβέομαι,deuterocanon verses added,2 Macc 9:29
+G8416,προσεῖπον,deuterocanon verses added,2 Macc 7:8
