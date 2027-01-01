@@ -11,7 +11,14 @@ A Greek dictionary module for [theWord](https://www.theword.net/), keyed to Stro
 
 `GBL-EPV_<date>.dct.zip` contains the `.dct.twm` file. Unzip it and put it in your theWord `Modules` folder. The newest dated file is the current one.
 
-## Latest update (2026-12-02)
+## Latest update (2027-01-01)
+
+- Replaced all **69** Rahlfs-only proper-name stubs (`G12946`–`G13143`) and **7** Swete-only proper-name stubs (`G12924`–`G12927`, `G12929`, `G12930`, `G12935`) with full definitions verified against `LXX Rahlfs+` and `SweteLXX+`
+- Enriched **373** terse category-only Septuagint proper-name definitions with English/Hebrew identifications, LXX vs. MT verse notes, and multi-referent senses
+- Added the missing definition for `G2136` (**Εὐοδία**, *Euodia*, Phil 4:2; LXX Prov 25:15)
+- Logged all **450** changes in `change-logs/GBL-EPV_proper_name_defs_2027-01-01_1726.csv` and `.xlsx`
+
+## Earlier update (2026-12-02)
 
 - New entries G15738 γέρας, G15739 ἠχώ, G15740 σωρός and G15741 ἐκπολεμέω, for words that had been tagged with the numbers of γῆρας, ἔχω, σορός and πολεμέω
 - G7652 corrected to ἐρεθισμός; G2865 κομίζω given its own headword and LSJ entry
