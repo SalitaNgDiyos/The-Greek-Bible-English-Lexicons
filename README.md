@@ -13,6 +13,7 @@ A Greek dictionary module for [theWord](https://www.theword.net/), keyed to Stro
 
 ## Latest update (2027-01-02)
 
+- Standardized personal attribution fields in module metadata and Appendix (`tid=24331`) to `Bro. Ed`
 - Standardized packaged module filenames to `TGBEL_YYYY-MM-DD_HHMM.dct.twm` / `TGBEL_YYYY-MM-DD_HHMM.dct.zip`, updated the in-module Appendix, and cleaned up deprecated release files
 
 ## Earlier update (2027-01-01)

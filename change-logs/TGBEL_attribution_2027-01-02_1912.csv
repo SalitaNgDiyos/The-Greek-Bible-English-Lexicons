@@ -1,0 +1,5 @@
+location,change
+config.contributors,Set to 'Bro. Ed'
+config.publisher,Set to 'Bro. Ed'
+config.about,Replaced script attribution with 'Bro. Ed'
+content.topic_id=24331,Replaced 3 attribution strings with 'Bro. Ed' and appended changelog entry
