@@ -1,13 +1,14 @@
-# The Greek Bible English Lexicons (TGBEL / GBL-EPV) — Mandatory Rules
+# The Greek Bible English Lexicons (`TGBEL` / `GBL-EPV`) — Mandatory Rules
 
 - **Repository:** `SalitaNgDiyos/The-Greek-Bible-English-Lexicons` (`main` branch)
 - **Module Identity:** `GBL-EPV` — *Greek Bible Lexicon - Various Authors* (theWord module id `jb51`)
+- **Packaged Filename Convention:** `TGBEL_YYYY-MM-DD_HHMM.dct.zip` (containing `TGBEL_YYYY-MM-DD_HHMM.dct.twm`, local time)
 - **Companion Repos:** `SalitaNgDiyos/LXX-Strongs-and-Morph-Codes` (tagged `LXX Brenton+`, `SweteLXX+`, `LXX Rahlfs+`) and `OT-Deuterocanon-Apocrypha` (Deuterocanon USFM)
 - **License:** `AGPL-3.0-or-later` for build & audit scripts (`tools/`)
 
 ## 1. Request-Batching TODO Rule (Strict)
 - Record every requested entry fix, audit task, or feature into a numbered TODO list (`#1`, `#2`, `#3`, ...) first.
-- Do **not** edit files, rebuild `GBL-EPV_*.dct.zip`, or commit until the user explicitly says **"Build"**.
+- Do **not** edit files, rebuild `TGBEL_*.dct.zip`, or commit until the user explicitly says **"Build"**.
 - Reset TODO numbering back to `#1` after each release.
 
 ## 2. GitHub Privacy & Attribution Rule (Strict)
@@ -22,7 +23,7 @@
 - Check all recurring defect classes: merged-Hebrew person/place homonyms, single-book definitions on multi-book entries, generic Deuterocanonical stubs, and inaccurate `Part of Speech:` tags.
 
 ## 4. Self-Contained Patch Scripts & RTF / SQLite Safety
-- Never mutate the original `.dct.twm` in place without a reproducible script; author a standalone Python script (`tools/apply_<short_topic>.py`) that reads the latest `GBL-EPV_*.dct.zip` and outputs a new timestamped `GBL-EPV_YYYY-MM-DD_HHMM.dct.zip` (local time).
+- Never mutate the original `.dct.twm` in place without a reproducible script; author a standalone Python script (`tools/apply_<short_topic>.py`) that reads the latest `TGBEL_*.dct.zip` and outputs a new timestamped `TGBEL_YYYY-MM-DD_HHMM.dct.zip` (containing `TGBEL_YYYY-MM-DD_HHMM.dct.twm`, local time).
 - Preserve all existing scholarly sections (`LSJ Definition:`, `BDB Definition:`, `Thayer Definition:`, `ISBE Definition:`, `OT (LXX) Occurrences:`, `Deuterocanon` notes) when inserting or updating a numbered `Definition:` block.
 - Use standard `GBL-EPV` RTF formatting (`\pard\sb0\sa120\li0\fi0` header + `\pard\sb0\sa120\li360\fi-360` hanging-indent paragraphs, `\uNNN ` for non-ASCII).
 - **Critical RTF Gotcha:** Some upstream BDB blocks have a non-zero initial brace depth. Always assert `brace_depth(new) == brace_depth(orig)` rather than `== 0`, and verify `PRAGMA integrity_check == 'ok'` before zipping.
@@ -33,6 +34,7 @@
 - Keep `config.about`, `Appendix` (`tid=24331`), and `README.md` synchronized whenever entry ranges, credits, or licensing notes change.
 - Note when any `G`-number renumbering or headword split also requires retagging companion LXX `.ot` modules (`SalitaNgDiyos/LXX-Strongs-and-Morph-Codes`) or Deuterocanon USFM files (`OT-Deuterocanon-Apocrypha`).
 
-## 6. Publishing & GitHub Actions Verification
-- Because `.dct.zip` (~32 MB) exceeds GitHub's 25 MB web upload limit, push via Git or run the build step in GitHub Actions (`.github/workflows/release.yml`), removing the superseded `GBL-EPV_*.dct.zip` so only the newest archive remains on `main`.
+## 6. Publishing, Release Hygiene & GitHub Actions Verification
+- Because `.dct.zip` (~33 MB) exceeds GitHub's 25 MB web upload limit, push via Git or run the build step in GitHub Actions (`.github/workflows/release.yml`), removing the superseded `TGBEL_*.dct.zip` so only the newest archive remains on `main`.
 - Always update `RELEASE_NOTES.md` before pushing so the **Release dictionary** workflow creates the GitHub Release cleanly, and verify the workflow run succeeds.
+- **Release Retention Rule:** Once the new `TGBEL_YYYY-MM-DD_HHMM` GitHub Release is verified live, delete all deprecated/superseded GitHub Releases and their Git tags so only the latest release remains on GitHub.

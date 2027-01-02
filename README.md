@@ -9,9 +9,13 @@ A Greek dictionary module for [theWord](https://www.theword.net/), keyed to Stro
 
 ## Download
 
-`GBL-EPV_<date>.dct.zip` contains the `.dct.twm` file. Unzip it and put it in your theWord `Modules` folder. The newest dated file is the current one.
+`TGBEL_<date>.dct.zip` contains the `.dct.twm` file. Unzip it and put it in your theWord `Modules` folder. The newest dated file is the current one.
 
-## Latest update (2027-01-01)
+## Latest update (2027-01-02)
+
+- Standardized packaged module filenames to `TGBEL_YYYY-MM-DD_HHMM.dct.twm` / `TGBEL_YYYY-MM-DD_HHMM.dct.zip`, updated the in-module Appendix, and cleaned up deprecated release files
+
+## Earlier update (2027-01-01)
 
 - Replaced all **69** Rahlfs-only proper-name stubs (`G12946`–`G13143`) and **7** Swete-only proper-name stubs (`G12924`–`G12927`, `G12929`, `G12930`, `G12935`) with full definitions verified against `LXX Rahlfs+` and `SweteLXX+`
 - Enriched **373** terse category-only Septuagint proper-name definitions with English/Hebrew identifications, LXX vs. MT verse notes, and multi-referent senses
